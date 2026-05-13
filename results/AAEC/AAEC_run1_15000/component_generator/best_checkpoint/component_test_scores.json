@@ -1,0 +1,15 @@
+{
+    "ACI_precision": 0.8618210862619808,
+    "ACI_recall": 0.8522906793048973,
+    "ACI_f1": 0.8570293884034949,
+    "ACC_precision": 0.7547923322683706,
+    "ACC_recall": 0.7464454976303317,
+    "ACC_f1": 0.750595710881652,
+    "ARI_precision": 0,
+    "ARI_recall": 0,
+    "ARI_f1": 0,
+    "ARC_precision": 0,
+    "ARC_recall": 0,
+    "ARC_f1": 0,
+    "loss": 0.054722806019894286
+}

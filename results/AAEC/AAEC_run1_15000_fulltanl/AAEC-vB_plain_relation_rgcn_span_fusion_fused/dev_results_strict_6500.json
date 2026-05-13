@@ -1,0 +1,50 @@
+{
+    "loss": 2.1718229855361737,
+    "arc_threshold": 0.5,
+    "arc_precision": 0.5301587301587302,
+    "arc_recall": 0.5251572327044025,
+    "arc_f1": 0.5276461295418642,
+    "labeled_edge_precision": 0.5111111111111111,
+    "labeled_edge_recall": 0.5062893081761006,
+    "labeled_edge_f1": 0.5086887835703001,
+    "rel_given_gold_acc": 0.9488188976377953,
+    "rel_acc": 0.9488188976377953,
+    "rel_given_gold_macro_f1": 0.7622921315959974,
+    "rel_macro_f1": 0.7622921315959974,
+    "rel_per_class_f1": {
+        "support": 0.9728601252609603,
+        "attack": 0.5517241379310345
+    },
+    "pred_arc_rel_label_counts": {
+        "support": 302,
+        "attack": 13
+    },
+    "gold_arc_rel_label_counts": {
+        "support": 238,
+        "attack": 16
+    },
+    "pred_arc_gold_label_breakdown": {
+        "gold_label_counts_on_predicted_arcs": {
+            "support": 155,
+            "attack": 12
+        },
+        "spurious_predicted_arcs": 148
+    },
+    "strict_all_gold_relation_eval": true,
+    "strict_arc_precision": 0.5301587301587302,
+    "strict_arc_recall": 0.5251572327044025,
+    "strict_arc_f1": 0.5276461295418642,
+    "strict_labeled_edge_precision": 0.5111111111111111,
+    "strict_labeled_edge_recall": 0.5062893081761006,
+    "strict_labeled_edge_f1": 0.5086887835703001,
+    "strict_arc_tp_fp_fn": {
+        "tp": 167,
+        "fp": 148,
+        "fn": 151
+    },
+    "strict_labeled_tp_fp_fn": {
+        "tp": 161,
+        "fp": 154,
+        "fn": 157
+    }
+}

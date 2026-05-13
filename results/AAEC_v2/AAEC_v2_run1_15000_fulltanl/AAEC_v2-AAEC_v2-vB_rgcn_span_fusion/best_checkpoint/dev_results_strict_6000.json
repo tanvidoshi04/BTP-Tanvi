@@ -1,0 +1,19 @@
+{
+    "loss": 1.9916551677804244,
+    "arc_threshold": 0.2,
+    "ARI_P": 0.43902439024390244,
+    "ARI_R": 0.11320754716981132,
+    "ARI": 0.18,
+    "ARC_P": 0.43902439024390244,
+    "ARC_R": 0.11320754716981132,
+    "ARC": 0.18,
+    "ARC_F1": 0.18,
+    "strict_all_gold_relation_eval": true,
+    "strict_ARI_P": 0.43902439024390244,
+    "strict_ARI_R": 0.11320754716981132,
+    "strict_ARI": 0.18,
+    "strict_ARC_P": 0.43902439024390244,
+    "strict_ARC_R": 0.11320754716981132,
+    "strict_ARC": 0.18,
+    "strict_ARC_F1": 0.18
+}

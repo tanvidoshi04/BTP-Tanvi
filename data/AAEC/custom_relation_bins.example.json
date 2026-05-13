@@ -1,0 +1,18 @@
+{
+  "bins": {
+    "attack": [
+      "Contrast"
+    ],
+    "support": [
+      "Cause",
+      "Elaboration",
+      "Evaluation",
+      "Explanation",
+      "Joint"
+    ],
+    "neutral": [
+      "Background",
+      "Enablement"
+    ]
+  }
+}
